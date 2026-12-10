@@ -1,12 +1,67 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+# dependencies
 node_modules/
+
+# Expo
+.expo/
+.expo-shared/
 dist/
-build/
-target/
+web-build/
+expo-env.d.ts
+
+# Native generated folders (CNG)
+/ios
+/android
+
+# Native signing and build artifacts
+.kotlin/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.orig.*
+*.aab
+*.apk
+*.ipa
+*.hbc
+
+# Metro
+.metro-health-check*
+
+# debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
 *.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# environment files: ignore every .env file, keep the example
 .env
 .env.*
-.DS_Store
+!.env.example
+
+# private keys and credentials with common names
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+*.ppk
+.npmrc
+.netrc
+.netrc.*
+
+# local secret folders
+secrets/
+.secrets/
+certs/
+
+# test and tool caches
+coverage/
+*.tsbuildinfo
+.eslintcache

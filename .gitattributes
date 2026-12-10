@@ -1,0 +1,47 @@
+# Normalize all text files to LF in the repository.
+* text=auto eol=lf
+
+# Source and config: LF everywhere, diffable.
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.mjs  text eol=lf
+*.cjs  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.svg  text eol=lf
+*.html text eol=lf
+
+# Windows scripts keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary assets: never convert, never diff as text.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.mp4  binary
+*.mov  binary
+*.mp3  binary
+*.zip  binary
+*.gz   binary
+*.tar  binary
+*.jks  binary
+*.keystore binary
+*.p12  binary
+*.p8   binary
+
+# Generated files: not in review.
+package-lock.json linguist-generated=true -diff
